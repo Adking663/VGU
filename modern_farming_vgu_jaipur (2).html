@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A student project exploring modern farming techniques, smart agriculture, precision farming and sustainable food production.">
+<title>Modern Farming Techniques | VGU Jaipur</title>
+<style>
+:root{--green:#174d35;--green2:#2d7a4b;--lime:#c9ef75;--cream:#f6f7ef;--ink:#17251d;--muted:#637267;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+a{text-decoration:none;color:inherit}.nav{position:sticky;top:0;z-index:20;background:rgba(246,247,239,.92);backdrop-filter:blur(14px);border-bottom:1px solid #e2e8dd}
+.nav-inner{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.5px;color:var(--green)}.brand-mark{width:38px;height:38px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:var(--lime);font-size:21px}
+.nav-links{display:flex;gap:24px;align-items:center;font-size:14px;font-weight:650;color:#405448}.nav-links a:hover{color:var(--green2)}.nav-cta{background:var(--green);color:white;padding:10px 16px;border-radius:999px}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--green)}
+.hero{max-width:1160px;margin:auto;padding:70px 22px 60px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--green2);font-size:12px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:#8bbd4a}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-3px;margin:18px 0 20px;color:var(--green);max-width:650px}h1 span{color:#79a83e}.hero p{font-size:17px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:13px 20px;border-radius:999px;font-weight:750;font-size:14px;display:inline-flex;align-items:center;gap:8px}.btn-primary{background:var(--green);color:white}.btn-light{background:#e8eee2;color:var(--green)}.hero-note{margin-top:24px;font-size:12px;color:#718074}
+.hero-visual{position:relative;min-height:440px;border-radius:30px;overflow:hidden;background:linear-gradient(145deg,#b5d58a,#356c48);box-shadow:0 25px 60px #244d3026}
+.hero-visual img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#102d20b8)}
+.floating{position:absolute;z-index:2;background:#ffffffed;border:1px solid #ffffff80;border-radius:17px;padding:13px 16px;box-shadow:0 12px 30px #173d2424}.float-one{left:18px;top:20px}.float-two{right:18px;bottom:20px}.floating strong{display:block;color:var(--green);font-size:14px}.floating small{color:var(--muted);font-size:11px}
+.stats{background:var(--green);color:white}.stats-inner{max-width:1160px;margin:auto;padding:25px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.stat{padding:6px 18px;border-right:1px solid #ffffff30}.stat:last-child{border:0}.stat b{display:block;font-size:25px;color:var(--lime)}.stat span{font-size:12px;color:#d4e3d7}
+section.content{max-width:1160px;margin:auto;padding:82px 22px}.section-head{max-width:680px;margin-bottom:35px}.kicker{color:var(--green2);font-weight:850;text-transform:uppercase;letter-spacing:1.5px;font-size:11px}h2{font-size:clamp(30px,4vw,46px);letter-spacing:-1.8px;line-height:1.1;color:var(--green);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e8ece4;border-radius:22px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 35px #1c4c2b13}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:21px}.icon{width:42px;height:42px;border-radius:13px;background:#edf4e7;display:grid;place-items:center;font-size:21px;margin-bottom:12px}.card h3{color:var(--green);margin:0 0 8px;font-size:19px}.card p{font-size:13px;color:var(--muted);margin:0}
+.feature{background:#e9f0e3;border-radius:28px;padding:35px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.feature img{width:100%;height:340px;object-fit:cover;border-radius:20px}.feature ul{padding-left:20px;color:#526357}.feature li{margin:10px 0}.pill{display:inline-block;background:#d7e8c7;color:var(--green);border-radius:30px;padding:6px 11px;font-size:11px;font-weight:800;margin:4px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:white;border:1px solid #e7ece3;border-radius:18px;padding:22px}.step b{font-size:30px;color:#9abb6d}.step h3{font-size:16px;color:var(--green);margin:8px 0}.step p{font-size:12px;color:var(--muted);margin:0}
+.callout{background:var(--green);color:white;border-radius:28px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px}.callout h2{color:white;max-width:620px;margin:8px 0}.callout p{color:#d4e3d7;max-width:600px}.callout .btn{background:var(--lime);color:var(--green);white-space:nowrap}
+footer{background:#102f21;color:#d8e5db;padding:35px 22px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px}.footer-inner strong{color:white}.disclaimer{opacity:.7;max-width:650px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-visual{min-height:350px}.cards{grid-template-columns:repeat(2,1fr)}.feature{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nav-links{display:none;position:absolute;top:66px;left:12px;right:12px;background:white;padding:18px;border-radius:16px;box-shadow:0 15px 35px #0002;flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero{gap:28px}h1{letter-spacing:-2px}.hero-visual{min-height:300px}.stats-inner{grid-template-columns:1fr;gap:10px}.stat{border-right:0;border-bottom:1px solid #ffffff30;padding:10px 4px}.stat:last-child{border:0}.cards{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.feature{padding:22px}.feature img{height:230px}.callout{padding:28px;display:block}.callout .btn{margin-top:10px}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="brand" href="#home"><span class="brand-mark">✳</span><span>AGRI<span style="color:#83ad4b">FUTURE</span></span></a>
+<div class="nav-links" id="navLinks"><a href="#about">Overview</a><a href="#techniques">Techniques</a><a href="#benefits">Benefits</a><a href="#future">Future</a></div>
+<a class="nav-cta" href="#techniques">Explore techniques ↗</a><button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+</div></nav>
+<main id="home">
+<header class="hero">
+<div><div class="eyebrow"><span class="dot"></span> Student Project · VGU Jaipur</div>
+<h1>Farming is changing. <span>Grow smarter.</span></h1>
+<p>Discover how technology, innovation and sustainable practices are transforming agriculture — helping farmers use resources wisely and build a more resilient food future.</p>
+<div class="actions"><a class="btn btn-primary" href="#techniques">Explore modern farming <span>→</span></a><a class="btn btn-light" href="#about">Learn the basics</a></div>
+<div class="hero-note">MODERN FARMING TECHNIQUES · AGRICULTURE · INNOVATION</div></div>
+<div class="hero-visual">
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85" alt="Green agricultural fields at sunrise">
+<div class="floating float-one"><strong>🌱 Smart agriculture</strong><small>Technology meets nature</small></div>
+<div class="floating float-two"><strong>♻️ Sustainable growth</strong><small>Better use of resources</small></div>
+</div></header>
+<div class="stats"><div class="stats-inner">
+<div class="stat"><b>Precision</b><span>Make decisions using field data</span></div><div class="stat"><b>Efficiency</b><span>Use water, energy and inputs wisely</span></div><div class="stat"><b>Sustainability</b><span>Protect soil and natural resources</span></div>
+</div></div>
+<section class="content" id="about"><div class="section-head"><div class="kicker">01 / Introduction</div><h2>What is modern farming?</h2><p>Modern farming combines scientific knowledge, improved equipment and digital tools with responsible agricultural practices. Its goal is to improve productivity while caring for soil, water, biodiversity and farmers' livelihoods.</p></div>
+<div class="feature"><div><span class="pill">SMART AGRICULTURE</span><span class="pill">SUSTAINABLE PRACTICES</span><h2>From traditional methods to data-driven decisions</h2><p style="color:#5c6d61">Farmers can now monitor crops, understand field conditions and apply resources more accurately. The best approach depends on local climate, soil, crop type and available resources.</p><ul><li>Monitor soil moisture and crop health.</li><li>Choose suitable seeds and crop varieties.</li><li>Reduce avoidable water and input wastage.</li><li>Combine technology with local farming knowledge.</li></ul></div>
+<img src="https://images.unsplash.com/photo-1523742813024-2f6b5f7f3f8d?auto=format&fit=crop&w=1000&q=85" alt="Farmer working in a green crop field"></div></section>
+<section class="content" id="techniques"><div class="section-head"><div class="kicker">02 / Key methods</div><h2>Six techniques shaping agriculture</h2><p>Explore some important methods used in modern agricultural systems.</p></div>
+<div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ce?auto=format&fit=crop&w=800&q=80" alt="Agricultural irrigation system"><div class="card-body"><div class="icon">💧</div><h3>Drip Irrigation</h3><p>Delivers water slowly near plant roots through pipes and emitters. It can reduce water loss when properly designed and maintained.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=800&q=80" alt="Drone flying above farmland"><div class="card-body"><div class="icon">🚁</div><h3>Drone Technology</h3><p>Helps survey fields and observe crop conditions. Some systems create maps that support better farm planning.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Digital technology and data monitoring"><div class="card-body"><div class="icon">📡</div><h3>Precision Farming</h3><p>Uses GPS, sensors, maps and data to manage field variability and apply inputs where they are needed.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80" alt="Hydroponic leafy plants" onerror="this.src='https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80'"><div class="card-body"><div class="icon">🥬</div><h3>Hydroponics</h3><p>Grows plants without soil, using a nutrient-rich water solution. It requires careful monitoring of nutrients and water quality.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Healthy green plants"><div class="card-body"><div class="icon">🌿</div><h3>Organic Farming</h3><p>Focuses on ecological processes, crop rotation, compost and approved biological methods to manage soil fertility and pests.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80" alt="Rows of crops growing on a farm"><div class="card-body"><div class="icon">🌾</div><h3>Crop Rotation</h3><p>Growing different crops in sequence can improve soil health, break pest cycles and support balanced nutrient use.</p></div></article>
+</div></section>
+<section class="content" id="benefits"><div class="section-head"><div class="kicker">03 / Why it matters</div><h2>Benefits of modern techniques</h2><p>When selected for the local conditions, modern methods can support more productive and resource-conscious farming.</p></div>
+<div class="process">
+<div class="step"><b>01</b><h3>Better water management</h3><p>Targeted irrigation and moisture monitoring can help avoid unnecessary water use.</p></div>
+<div class="step"><b>02</b><h3>Informed decisions</h3><p>Field observations and sensor data help farmers respond to crop needs.</p></div>
+<div class="step"><b>03</b><h3>Soil protection</h3><p>Crop rotation and soil-care practices support long-term field health.</p></div>
+<div class="step"><b>04</b><h3>Less avoidable waste</h3><p>Careful planning can improve the use of seeds, fertilisers and other inputs.</p></div>
+</div></section>
+<section class="content" id="future"><div class="callout"><div><div class="eyebrow" style="color:var(--lime)">04 / The road ahead</div><h2>The future of farming is smart, sustainable and inclusive.</h2><p>Technology works best when it is affordable, accessible and adapted to farmers' real needs. Combining innovation with local knowledge can help build resilient agricultural communities.</p></div><a class="btn" href="#home">Back to top ↑</a></div></section>
+</main>
+<footer><div class="footer-inner"><div><strong>AGRI FUTURE</strong><br>Modern Farming Techniques</div><div class="disclaimer">Academic project presentation · VGU Jaipur. This is an independent student-project website concept and is not an official university website.</div><div>© <span id="year"></span> · Educational Project</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));</script>
+</body></html>
